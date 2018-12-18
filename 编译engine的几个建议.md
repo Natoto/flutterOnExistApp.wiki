@@ -58,9 +58,9 @@ Once the artifacts are built, you can start using them in your application by fo
 
 * 断点调试方法，xcode 添加symbol breadpoint，随便设置engine里面的某一个方法，如FlutterDartProject.mm 里面的  initWithFlutterAssets：dartMain:packages:
 
-*  ！！！ 同步最新的代码之后 git pull upstream master,,src目录中，回滚到当天的提交 
+*  ！！！ 同步最新的代码之后 git pull upstream master,,src目录中，回滚到当天的提交,在flutter工程 `flutter/bin/internal/engine.version`
        git reset --hard af454a046be29cc4b8a3f810a925ac60dd27f84f 为了防止最新的代码在旧的flutter中不可用
-       gclient sync --with_branch_heads —with_tags
+       gclient sync --with_branch_heads --with_tags
 
 查看flutter当前版本
 flutter --version
