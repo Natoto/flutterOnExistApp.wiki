@@ -1,5 +1,0 @@
-
-
-1.0flutter解决了FlutterViewController的循环引用问题，但是把循环引用的问题转嫁到了FlutterEngine上面，用FlutterEngine管理所有的methodchannel 
-
-1. FlutterViewController 是可以是
