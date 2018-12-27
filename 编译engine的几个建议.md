@@ -8,10 +8,11 @@ https://flutter.io/sdk-archive/#macos
 手把手编译教程 
 https://github.com/Natoto/engine/blob/master/CONTRIBUTING.md
 
-最新编译教程
+1.0 编译教程
 https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment
 
-已经失传的编译教程
+已经失传的编译教程0.9.4
+https://github.com/Natoto/flutterOnExistApp/wiki/0.9.4-%E7%BC%96%E8%AF%91engine%E7%9A%84%E6%AD%A5%E9%AA%A4
 
 同步了最新的engine
 设置ssh
