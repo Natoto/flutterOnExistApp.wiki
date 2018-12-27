@@ -8,6 +8,11 @@ https://flutter.io/sdk-archive/#macos
 手把手编译教程 
 https://github.com/Natoto/engine/blob/master/CONTRIBUTING.md
 
+最新编译教程
+https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment
+
+已经失传的编译教程
+
 同步了最新的engine
 设置ssh
 fork engine 到自己git仓库
