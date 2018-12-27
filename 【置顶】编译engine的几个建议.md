@@ -9,16 +9,26 @@ https://flutter.io/sdk-archive/#macos
 https://github.com/Natoto/engine/blob/master/CONTRIBUTING.md
 
 1.0 编译教程
-https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment
+
+官方 https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment
+
+备份 https://github.com/Natoto/flutterOnExistApp/wiki/1.0-Setting-up-the-Engine-development-environment
 
 已经失传的编译教程0.9.4
+
 https://github.com/Natoto/flutterOnExistApp/wiki/0.9.4-%E7%BC%96%E8%AF%91engine%E7%9A%84%E6%AD%A5%E9%AA%A4
 
 同步了最新的engine
 设置ssh
 fork engine 到自己git仓库
 
+常用的编译命令
+https://github.com/Natoto/flutterOnExistApp/wiki/%E5%B8%B8%E7%94%A8%E7%BC%96%E8%AF%91%E5%91%BD%E4%BB%A4 
+
+
 以iOS编译为例 
+
+
 -----
 
 
